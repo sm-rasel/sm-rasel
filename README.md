@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/sm-rasel/sm-rasel/master/name.svg" alt="Mahfujur Rahman" />
+  <img src="https://raw.githubusercontent.com/sm-rasel/sm-rasel/master/name.svg" alt="Arifuzzaman Rasel" />
 </h1>
 
 <h1 align="center">✨ Hi there, Beautiful People 👋 ✨</h1>
