@@ -36,7 +36,26 @@
   - **Server Management:** ![cPanel](https://img.shields.io/badge/cPanel-9B5A6D?style=for-the-badge&logo=cpanel&logoColor=white) ![hPanel](https://img.shields.io/badge/hPanel-22D3EE?style=for-the-badge&logo=hPanel&logoColor=white)  
   - **Virtualization & Containerization:** ![VPS](https://img.shields.io/badge/VPS-00A9E0?style=for-the-badge&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
 - 💞️ **Open to collaboration on exciting software projects.**  
-- 📫 **Reach me at:** [arifuzzamanrasel07@gmail.com](mailto:arifuzzamanrasel07@gmail.com)  
+- 📫 **Reach me at:** [arifuzzamanrasel07@gmail.com](mailto:arifuzzamanrasel07@gmail.com)
+
+
+---
+
+## 🚀 What I Do
+
+- Build full-stack web applications using Laravel, Vue.js, MySQL, and Tailwind CSS
+- Develop admin panels, SaaS platforms, REST APIs, and scalable backend systems
+- Work with deployment, VPS, Docker, cPanel/hPanel, and production server management
+
+---
+
+## 📌 Featured Work
+
+- SaaS Admin Dashboards
+- eCommerce Platforms
+- ERP/Management Systems
+- REST API Development
+- Deployment & Server Management
 
 ---
 
